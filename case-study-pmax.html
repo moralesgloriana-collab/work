@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance Max strategy, a case study by Gloriana Morales</title>
+<meta name="description" content="End-to-end UX strategy for Microsoft Advertising’s Performance Max web experience.">
+<meta name="theme-color" content="#0F2A22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the case study</a>
+<div class="curtain" aria-hidden="true"><span class="brand-mark">GM</span></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Gloriana Morales, home"><span class="brand-mark" aria-hidden="true">GM</span><span class="brand-name">Gloriana Morales</span></a>
+    <nav class="nav" aria-label="Main">
+      <span class="nav-pill" aria-hidden="true"></span>
+      <a href="index.html#work" class="is-active">Work</a>
+      <a href="index.html#approach">Approach</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-end">
+      <a class="btn btn--solid btn--sm" href="CV/GlorianaMorales-CV.pdf" download>Résumé<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="cs-hero dark cs-hero--wide" data-opener aria-labelledby="cs-title">
+    <canvas class="threads" data-calm data-count="40" aria-hidden="true"></canvas>
+    <div class="wrap grid">
+      <p class="crumbs"><a href="index.html#work"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>All work</a><span aria-hidden="true">/</span><span>Product and UX</span></p>
+      <h1 class="cs-title h1" id="cs-title">Performance Max strategy</h1>
+      <p class="cs-lede lede measure">End-to-end UX strategy for a product launching with no users to learn from: competitor research, personas, journeys and wireframes.</p>
+      <ul class="cs-tags" aria-label="Disciplines"><li class="chip">UX strategy</li><li class="chip">Research</li><li class="chip">Content strategy</li><li class="chip">User journeys</li><li class="chip">Wireframes</li></ul>
+      <dl class="cs-facts" style="--n:4"><div><dt>Client</dt><dd>Microsoft Advertising</dd></div><div><dt>My role</dt><dd>Research, strategy, wireframes</dd></div><div><dt>Date</dt><dd>August 2023</dd></div><div><dt>Scope</dt><dd>Full UX strategy</dd></div></dl>
+      <figure class="cs-cover">
+        <button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX Cover.png" alt="Performance Max pages on laptop, tablet and phone"></button>
+      </figure>
+    </div>
+  </section>
+  <nav class="toc" aria-label="Sections of this case study">
+    <a href="#overview">Overview</a>
+    <a href="#competitors">Competitors</a>
+    <a href="#personas">Personas</a>
+    <a href="#strategy">Strategy</a>
+    <a href="#outcome">Outcome</a>
+  </nav>
+
+  <article class="cs-body cs-body--wide" id="story">
+    <div class="wrap">
+
+      <section class="grid cs-section" id="overview" aria-labelledby="h-overview">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-overview">Overview</h2></div></div>
+        <div class="content">
+          <p class="lede">Performance Max (PMAX) is a campaign type that uses Microsoft Advertising’s automation to run ads across every surface and maximize conversions. The challenge: explain a complex, automated product to new and experienced advertisers in a clear, user-centered way.</p>
+          <p>PMAX was launching to general availability without existing Microsoft Advertising users, so I studied current Google Ads PMAX users to understand their real gains, pains and needs, and built the full UX strategy from there.</p>
+        </div>
+      </section>
+
+      <section class="grid cs-section" id="competitors" aria-labelledby="h-competitors">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-competitors">Competitor analysis</h2></div></div>
+        <div class="content">
+          <p>I analyzed the content, architecture and visual design of the main competing platforms (Google for Retail PMAX, Jasper, Adobe Marketo, Revealbot and others) to understand how they communicate and find gaps Microsoft Advertising could own.</p>
+          <div class="callout"><span class="ui">Key insight</span><p>Most AI advertising platforms lead with a two-column hero and build trust through testimonials and success-by-numbers. Microsoft Advertising could stand out by speaking to advertiser goals instead of product features.</p></div>
+          <figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 3.jpeg" alt="Design problems framed as how might we statements" loading="lazy"></button><figcaption><span class="n">Fig. 1</span><span>Design problems, framed as how-might-we statements.</span></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="grid cs-section" id="personas" aria-labelledby="h-personas">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-personas">User personas</h2></div></div>
+        <div class="content">
+          <p>Two core personas emerged from real Google Ads PMAX behavior:</p>
+          <div class="cards2"><div class="persona"><div class="persona-head"><span class="persona-mark" aria-hidden="true">JD</span><div><h3>The Doer</h3><span class="small muted">John, SMB owner</span></div></div><ul><li>Wants global reach without complexity</li><li>Cost-aware and values saving time</li><li>Trusts big brand names</li></ul></div><div class="persona"><div class="persona-head"><span class="persona-mark" aria-hidden="true">JA</span><div><h3>The Achiever</h3><span class="small muted">Jane, agency marketer</span></div></div><ul><li>Manages multiple clients</li><li>Needs detailed feature information</li><li>Wants placement clarity and control over assets</li></ul></div></div>
+        </div>
+        <div class="wide"><div class="pair"><figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 1.jpeg" alt="Persona slide for the Doer, an SMB owner" loading="lazy"></button><figcaption><span class="n">Fig. 2</span><span>Persona: the Doer.</span></figcaption></figure><figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 2.jpeg" alt="Persona slide for the Achiever, an agency marketer" loading="lazy"></button><figcaption><span class="n">Fig. 3</span><span>Persona: the Achiever.</span></figcaption></figure></div></div>
+      </section>
+
+      <section class="grid cs-section" id="strategy" aria-labelledby="h-strategy">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-strategy">Strategy</h2></div></div>
+        <div class="content">
+          <p>The strategy rests on three pillars that reinforce each other:</p>
+          <div class="cards3"><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><circle cx="3.5" cy="12.5" r="1.5"/><circle cx="12.5" cy="3.5" r="1.5"/><path d="M5 12.5h4.5a2 2 0 0 0 0-4h-3a2 2 0 0 1 0-4H11"/></svg></span><h3>General to specific</h3><p>Introduce PMAX for what it is, build trust with new users, then offer deeper links for experienced or undecided users.</p></div><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><circle cx="6" cy="5.5" r="2.25"/><path d="M2 13c0-2.2 1.8-3.5 4-3.5s4 1.3 4 3.5"/><circle cx="11.5" cy="6" r="1.75"/><path d="M11 9.5c1.7 0 3 1.1 3 3"/></svg></span><h3>User centric</h3><p>Match the new brand voice, speak to user goals instead of product specs, and improve discoverability with intent-aligned terms.</p></div><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2"/></svg></span><h3>Conversion focused</h3><p>Invite the right audience to sign up with clear what, why and how content, plus simple steps to get started.</p></div></div>
+          <figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 4.jpeg" alt="Strategy pillars slide" loading="lazy"></button><figcaption><span class="n">Fig. 4</span><span>The three pillars of the strategy.</span></figcaption></figure>
+        </div>
+        <div class="wide"><div class="pair"><figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 5.jpeg" alt="User journey for an undecided digital marketer" loading="lazy"></button><figcaption><span class="n">Fig. 5</span><span>Journey: the undecided digital marketer.</span></figcaption></figure><figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 7.jpeg" alt="User journey for an experienced marketer" loading="lazy"></button><figcaption><span class="n">Fig. 6</span><span>Journey: the experienced marketer.</span></figcaption></figure></div></div>
+      </section>
+
+      <section class="grid cs-section" id="outcome" aria-labelledby="h-outcome">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-outcome">The outcome</h2></div></div>
+        <div class="content">
+          <p class="lede">The strategy gave the marketing team something they didn’t have before: a shared, evidence-based direction.</p>
+          <p>It aligned content, architecture and persona-based journeys into one reference the visual design phase could build from directly. The page moves people from high-level value to technical depth in six sections: hero, benefits, goals, differentiating features, how to start, and an optional scheduler or case study.</p>
+          <dl class="stats" style="--n:3"><div><dt>personas from real behavior</dt><dd>2</dd></div><div><dt>strategy pillars</dt><dd>3</dd></div><div><dt>page sections</dt><dd>6</dd></div></dl>
+          <figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/MSA PMAX - Image 8.jpeg" alt="Annotated wireframe of the Performance Max page" loading="lazy"></button><figcaption><span class="n">Fig. 7</span><span>Annotated wireframe of the page architecture.</span></figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <section class="next" aria-label="Next case study">
+    <div class="wrap">
+      <a href="case-study-learning-lab.html">
+        <span style="display:grid;gap:.5rem"><span class="small muted">Next case study</span><span class="h1">Learning Lab redesign</span><span class="muted">Microsoft Advertising, 1 week</span></span>
+        <span class="next-go" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="contact dark" id="contact" aria-labelledby="contact-title">
+    <canvas class="threads" data-calm data-count="34" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h2 class="h1" id="contact-title">Too tangled for a template? Let’s talk.</h2>
+      <div class="mailbox">
+        <span class="mailbox-addr">morales.gloriana@gmail.com</span>
+        <span class="mailbox-actions">
+          <button type="button" class="btn btn--ghost btn--sm" data-copy="morales.gloriana@gmail.com">Copy<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/></svg></button>
+          <a class="btn btn--solid btn--sm" href="mailto:morales.gloriana@gmail.com">Write to me<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+        </span>
+      </div>
+      <div class="grid contact-grid">
+        <a class="tile" href="https://www.linkedin.com/in/gloriana-morales-barrientos-53242326" target="_blank" rel="noopener">
+          <span class="tile-top"><span>LinkedIn</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+          <span><span class="tile-main">Gloriana Morales</span><span class="tile-sub" style="display:block">Career history and recommendations</span></span>
+        </a>
+        <a class="tile" href="CV/GlorianaMorales-CV.pdf" download>
+          <span class="tile-top"><span>Résumé</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></span>
+          <span><span class="tile-main">Download the PDF</span><span class="tile-sub" style="display:block">2.4 MB</span></span>
+        </a>
+        <div class="tile">
+          <span class="tile-top"><span>Local time in San José</span><span class="dot dot--live"></span></span>
+          <span><span class="tile-main num" data-clock>&nbsp;</span><span class="tile-sub" style="display:block" data-tzdiff>&nbsp;</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Gloriana Morales. Designed and built in Costa Rica.</span>
+    <a class="link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="lb-top">
+    <span class="ui" data-lb-count>1 of 1</span>
+    <button type="button" class="icon-btn" data-lb-close aria-label="Close image viewer"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button>
+  </div>
+  <div class="lb-stage"><img alt=""></div>
+  <div class="lb-bottom">
+    <span data-lb-cap></span>
+    <span class="lb-nav">
+      <button type="button" class="icon-btn" data-lb-prev aria-label="Previous image"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg></button>
+      <button type="button" class="icon-btn" data-lb-next aria-label="Next image"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    </span>
+  </div>
+</dialog>
+
+<div class="cursor" aria-hidden="true"><span>Expand</span><svg class="icon" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></div>
+<div class="toast" role="status" aria-live="polite"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span></span></div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

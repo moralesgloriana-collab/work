@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Lab redesign, a case study by Gloriana Morales</title>
+<meta name="description" content="A layered token system that brought Microsoft Advertising Learning Lab back in line with the main site in one week.">
+<meta name="theme-color" content="#0F2A22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the case study</a>
+<div class="curtain" aria-hidden="true"><span class="brand-mark">GM</span></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Gloriana Morales, home"><span class="brand-mark" aria-hidden="true">GM</span><span class="brand-name">Gloriana Morales</span></a>
+    <nav class="nav" aria-label="Main">
+      <span class="nav-pill" aria-hidden="true"></span>
+      <a href="index.html#work" class="is-active">Work</a>
+      <a href="index.html#approach">Approach</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-end">
+      <a class="btn btn--solid btn--sm" href="CV/GlorianaMorales-CV.pdf" download>Résumé<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="cs-hero dark cs-hero--wide" data-opener aria-labelledby="cs-title">
+    <canvas class="threads" data-calm data-count="40" aria-hidden="true"></canvas>
+    <div class="wrap grid">
+      <p class="crumbs"><a href="index.html#work"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>All work</a><span aria-hidden="true">/</span><span>Product and UX</span></p>
+      <h1 class="cs-title h1" id="cs-title">Learning Lab redesign</h1>
+      <p class="cs-lede lede measure">Two products that had drifted apart, brought back into one visual language in a week with a layered token system.</p>
+      <ul class="cs-tags" aria-label="Disciplines"><li class="chip">UI design</li><li class="chip">Design systems</li><li class="chip">Design tokens</li><li class="chip">Responsive</li></ul>
+      <dl class="cs-facts" style="--n:4"><div><dt>Client</dt><dd>Microsoft Advertising</dd></div><div><dt>My role</dt><dd>UI design</dd></div><div><dt>Duration</dt><dd>1 week</dd></div><div><dt>Scope</dt><dd>Full UI and token system</dd></div></dl>
+      <figure class="cs-cover">
+        <button type="button" data-zoom data-cursor="Expand"><img src="Images/MSFT Learning Lab Cover Image.png" alt="Learning Lab on desktop and tablet"></button>
+      </figure>
+    </div>
+  </section>
+  <nav class="toc" aria-label="Sections of this case study">
+    <a href="#background">Background</a>
+    <a href="#insight">Insight</a>
+    <a href="#home">Homepage</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#devices">Multi-device</a>
+  </nav>
+
+  <article class="cs-body cs-body--wide" id="story">
+    <div class="wrap">
+
+      <section class="grid cs-section" id="background" aria-labelledby="h-background">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-background">Background</h2></div></div>
+        <div class="content">
+          <p class="lede">The Microsoft Advertising Learning Lab was built on a fork of the main Advertising site. After a major re-platform, the two had diverged: they looked and felt like different products, with inconsistent color, type and components.</p>
+          <p>The ask was to bring everything into alignment in one week, without a full rebuild, using a layered token system that could keep both products in sync from then on.</p>
+          <div class="callout"><span class="ui">Two worlds, one brand</span><p>Each product had built up its own color scales, type ramps and component styles. People moving between them hit a wall of visual dissonance that eroded trust in both.</p></div>
+        </div>
+      </section>
+
+      <section class="grid cs-section" id="insight" aria-labelledby="h-insight">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-insight">The insight</h2></div></div>
+        <div class="content">
+          <p>Instead of redesigning component by component, the fix was structural: a layered, eight-level variable system where one token swap cascades through color, typography and components at once.</p>
+          <div class="cards4"><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><path d="M8 2a6 6 0 1 0 0 12c1 0 1.2-.8.8-1.5-.5-.8 0-1.7 1-1.7H11a3 3 0 0 0 3-3C14 4.6 11.3 2 8 2z"/><circle cx="5" cy="7" r=".7"/><circle cx="8" cy="5" r=".7"/><circle cx="11" cy="7" r=".7"/></svg></span><h3>Core colors</h3><p>Eight-level color scales mapped to semantic tokens. One variable change reaches every surface, state and component.</p></div><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><path d="M3 4V3h10v1M8 3v10M6 13h4"/></svg></span><h3>Typography</h3><p>One type ramp for H1 to H4, body, CTA, disclaimer and eyebrow styles, shared by both products without override conflicts.</p></div><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="9" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="2.5" y="9" width="4.5" height="4.5" rx="1"/><circle cx="11.25" cy="11.25" r="2.25"/></svg></span><h3>Components</h3><p>Buttons, cards, navigation and forms rebuilt on the tokens. What needed individual overrides now cascades automatically.</p></div><div class="mini"><span class="mini-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><path d="M8 2 13 4v4c0 3-2.2 5-5 6-2.8-1-5-3-5-6V4z"/></svg></span><h3>Future-proof</h3><p>Brand updates now flow through on their own instead of needing manual edits in both codebases. A structural fix, not a cosmetic patch.</p></div></div>
+        </div>
+      </section>
+
+      <section class="grid cs-section" id="home" aria-labelledby="h-home">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-home">Homepage</h2></div></div>
+        <div class="content">
+          <p>The homepage was rebuilt to match the Microsoft Advertising system: a consistent surface hierarchy, unified navigation, and a type ramp that finally matched the main product.</p>
+          <figure class="fig"><div class="scroller-wrap"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Typography and large number styles in the token system, scrollable"><img src="Images/Learning Lab - Design System.jpeg" alt="Typography and large number styles in the token system" loading="lazy"></div></div><figcaption><span class="n">Fig. 1</span><span>Typography styles in the shared token system.</span></figcaption></figure>
+        </div>
+        <div class="wide"><div class="screens"><figure class="fig"><div class="scroller-wrap"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Learning Lab homepage on desktop, full length, scrollable"><img src="Images/Learning Lab Home.png" alt="Learning Lab homepage on desktop, full length" loading="lazy"></div></div><figcaption><span class="n">Fig. 2</span><span>Homepage, desktop.</span></figcaption></figure><figure class="fig"><div class="scroller-wrap scroller--narrow"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Learning Lab homepage on tablet, full length, scrollable"><img src="Images/Learning Lab Home Tablet.png" alt="Learning Lab homepage on tablet, full length" loading="lazy"></div></div><figcaption><span class="n">Fig. 3</span><span>Homepage, tablet.</span></figcaption></figure></div></div>
+      </section>
+
+      <section class="grid cs-section" id="dashboard" aria-labelledby="h-dashboard">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-dashboard">User dashboard</h2></div></div>
+        <div class="content">
+          <p>The dashboard and learning path views now show progress clearly, with token-aligned cards, consistent status indicators and a layout grid that works across device widths.</p>
+        </div>
+        <div class="wide"><div class="screens"><figure class="fig"><div class="scroller-wrap"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="User dashboard on desktop, full length, scrollable"><img src="Images/Learning Lab User Dashboard.png" alt="User dashboard on desktop, full length" loading="lazy"></div></div><figcaption><span class="n">Fig. 4</span><span>User dashboard, desktop.</span></figcaption></figure><figure class="fig"><div class="scroller-wrap scroller--narrow"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Dashboard with learning paths in progress on tablet, scrollable"><img src="Images/Learning Lab - User Dashboard - Paths began D.png" alt="Dashboard with learning paths in progress on tablet" loading="lazy"></div></div><figcaption><span class="n">Fig. 5</span><span>Learning paths in progress, tablet.</span></figcaption></figure></div></div>
+      </section>
+
+      <section class="grid cs-section" id="devices" aria-labelledby="h-devices">
+        <div class="side"><div class="sticky"><h2 class="h2" id="h-devices">Every screen size</h2></div></div>
+        <div class="content">
+          <p>The token system gave desktop, tablet and mobile the same visual language, scaled correctly for each screen without per-breakpoint overrides.</p>
+          <figure class="fig"><button type="button" data-zoom data-cursor="Expand"><img src="Images/Learning Lab - Mobile screens Collage.png" alt="Mobile screens across the learning journey" loading="lazy"></button><figcaption><span class="n">Fig. 6</span><span>Mobile screens across the learning journey.</span></figcaption></figure>
+        </div>
+        <div class="wide"><div class="screens"><figure class="fig"><div class="scroller-wrap"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Edit profile screen on tablet, scrollable"><img src="Images/Learning Lab - Sign in.png" alt="Edit profile screen on tablet" loading="lazy"></div></div><figcaption><span class="n">Fig. 7</span><span>Editing a profile, tablet.</span></figcaption></figure><figure class="fig"><div class="scroller-wrap scroller--narrow"><span class="scroller-hint chip chip--glass">Scroll inside to see more</span><div class="scroller" tabindex="0" role="region" aria-label="Learning Lab on mobile, full length, scrollable"><img src="Images/Learning Lab Mobile.png" alt="Learning Lab on mobile, full length" loading="lazy"></div></div><figcaption><span class="n">Fig. 8</span><span>Homepage, mobile.</span></figcaption></figure></div></div>
+      </section>
+    </div>
+  </article>
+
+  <section class="next" aria-label="Next case study">
+    <div class="wrap">
+      <a href="case-study-xandr.html">
+        <span style="display:grid;gap:.5rem"><span class="small muted">Next case study</span><span class="h1">Xandr’s Deal Library</span><span class="muted">Microsoft and Xandr, 4 weeks</span></span>
+        <span class="next-go" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="contact dark" id="contact" aria-labelledby="contact-title">
+    <canvas class="threads" data-calm data-count="34" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h2 class="h1" id="contact-title">Too tangled for a template? Let’s talk.</h2>
+      <div class="mailbox">
+        <span class="mailbox-addr">morales.gloriana@gmail.com</span>
+        <span class="mailbox-actions">
+          <button type="button" class="btn btn--ghost btn--sm" data-copy="morales.gloriana@gmail.com">Copy<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/></svg></button>
+          <a class="btn btn--solid btn--sm" href="mailto:morales.gloriana@gmail.com">Write to me<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+        </span>
+      </div>
+      <div class="grid contact-grid">
+        <a class="tile" href="https://www.linkedin.com/in/gloriana-morales-barrientos-53242326" target="_blank" rel="noopener">
+          <span class="tile-top"><span>LinkedIn</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+          <span><span class="tile-main">Gloriana Morales</span><span class="tile-sub" style="display:block">Career history and recommendations</span></span>
+        </a>
+        <a class="tile" href="CV/GlorianaMorales-CV.pdf" download>
+          <span class="tile-top"><span>Résumé</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg></span>
+          <span><span class="tile-main">Download the PDF</span><span class="tile-sub" style="display:block">2.4 MB</span></span>
+        </a>
+        <div class="tile">
+          <span class="tile-top"><span>Local time in San José</span><span class="dot dot--live"></span></span>
+          <span><span class="tile-main num" data-clock>&nbsp;</span><span class="tile-sub" style="display:block" data-tzdiff>&nbsp;</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Gloriana Morales. Designed and built in Costa Rica.</span>
+    <a class="link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Image viewer">
+  <div class="lb-top">
+    <span class="ui" data-lb-count>1 of 1</span>
+    <button type="button" class="icon-btn" data-lb-close aria-label="Close image viewer"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button>
+  </div>
+  <div class="lb-stage"><img alt=""></div>
+  <div class="lb-bottom">
+    <span data-lb-cap></span>
+    <span class="lb-nav">
+      <button type="button" class="icon-btn" data-lb-prev aria-label="Previous image"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg></button>
+      <button type="button" class="icon-btn" data-lb-next aria-label="Next image"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    </span>
+  </div>
+</dialog>
+
+<div class="cursor" aria-hidden="true"><span>Expand</span><svg class="icon" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></div>
+<div class="toast" role="status" aria-live="polite"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg><span></span></div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
